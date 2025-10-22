@@ -1,0 +1,210 @@
+[
+  {
+    "id": 1,
+    "name": "Blue T-Shirt",
+    "price": 1672,
+    "description": "Comfortable cotton T-shirt",
+    "image": "/images/blue-tshirt.jpg",
+    "rating": 4.2,
+    "category": "Clothing"
+  },
+  {
+    "id": 2,
+    "name": "Running Shoes",
+    "price": 5192,
+    "description": "Lightweight running shoes",
+    "image": "/images/shoes.jpg",
+    "rating": 4.5,
+    "category": "Footwear"
+  },
+  {
+    "id": 3,
+    "name": "Smart Watch",
+    "price": 11353,
+    "description": "Water-resistant smart watch",
+    "image": "/images/smartwatch.jpg",
+    "rating": 4.0,
+    "category": "Electronics"
+  },
+  {
+    "id": 4,
+    "name": "Red Shirt",
+    "price": 2552,
+    "description": "Comfortable red shirt made from soft cotton.",
+    "image": "/images/red-shirt.jpg",
+    "rating": 4.5,
+    "category": "Clothing"
+  },
+  {
+    "id": 5,
+    "name": "Blue Jeans",
+    "price": 4312,
+    "description": "Classic blue denim jeans with a slim fit.",
+    "image": "/images/blue-jeans.jpg",
+    "rating": 4.3,
+    "category": "Clothing"
+  },
+  {
+    "id": 6,
+    "name": "Smart Watch",
+    "price": 11353,
+    "description": "Water-resistant smart watch with heart-rate monitor.",
+    "image": "/images/smartwatch.jpg",
+    "rating": 4.0,
+    "category": "Electronics"
+  },
+  {
+    "id": 7,
+    "name": "White Shoes",
+    "price": 5192,
+    "description": "Comfortable white sneakers for everyday wear.",
+    "image": "/images/white-shoes.jpg",
+    "rating": 4.4,
+    "category": "Footwear"
+  },
+  {
+    "id": 8,
+    "name": "Black Jacket",
+    "price": 6953,
+    "description": "Warm black jacket with durable outer shell.",
+    "image": "/images/black-jacket.jpg",
+    "rating": 4.2,
+    "category": "Clothing"
+  },
+  {
+    "id": 9,
+    "name": "Green T-Shirt",
+    "price": 2112,
+    "description": "Soft green t-shirt with a modern cut.",
+    "image": "/images/green-tshirt.jpg",
+    "rating": 4.1,
+    "category": "Clothing"
+  },
+  {
+    "id": 10,
+    "name": "Gray Hoodie",
+    "price": 3432,
+    "description": "Cozy hoodie with a front pocket and drawstring.",
+    "image": "/images/gray-hoodie.jpg",
+    "rating": 4.5,
+    "category": "Clothing"
+  },
+  {
+    "id": 11,
+    "name": "Formal Shoes",
+    "price": 7833,
+    "description": "Elegant black leather formal shoes.",
+    "image": "/images/formal-shoes.jpg",
+    "rating": 4.2,
+    "category": "Footwear"
+  },
+  {
+    "id": 12,
+    "name": "White Dress",
+    "price": 6073,
+    "description": "Lightweight white dress perfect for summer events.",
+    "image": "/images/white-dress.jpg",
+    "rating": 4.3,
+    "category": "Clothing"
+  },
+  {
+    "id": 13,
+    "name": "Wireless Keyboard",
+    "price": 3960,
+    "description": "Slim and silent wireless keyboard with long battery life and ergonomic keys.",
+    "image": "/images/wireless-keyboard.jpg",
+    "rating": 4.4,
+    "category": "Electronics"
+  },
+  {
+    "id": 14,
+    "name": "Black Trousers",
+    "price": 4752,
+    "description": "Slim-fit black trousers for formal or casual wear.",
+    "image": "/images/black-trousers.jpg",
+    "rating": 4.0,
+    "category": "Clothing"
+  },
+  {
+    "id": 15,
+    "name": "Brown Handbag",
+    "price": 6953,
+    "description": "Stylish leather handbag with an adjustable strap.",
+    "image": "/images/brown-handbag.jpg",
+    "rating": 4.4,
+    "category": "Accessories"
+  },
+  {
+    "id": 16,
+    "name": "Black Sunglasses",
+    "price": 2112,
+    "description": "Trendy sunglasses with full UV protection.",
+    "image": "/images/black-sunglasses.jpg",
+    "rating": 4.1,
+    "category": "Accessories"
+  },
+  {
+    "id": 17,
+    "name": "Silver Watch",
+    "price": 8713,
+    "description": "Premium silver wristwatch with metal strap.",
+    "image": "/images/silver-watch.jpg",
+    "rating": 4.6,
+    "category": "Accessories"
+  },
+  {
+    "id": 18,
+    "name": "Blue Scarf",
+    "price": 1672,
+    "description": "Soft woolen scarf for chilly days.",
+    "image": "/images/blue-scarf.jpg",
+    "rating": 4.2,
+    "category": "Accessories"
+  },
+  {
+    "id": 19,
+    "name": "Leather Belt",
+    "price": 2552,
+    "description": "Durable brown leather belt for everyday use.",
+    "image": "/images/leather-belt.jpg",
+    "rating": 4.0,
+    "category": "Accessories"
+  },
+  {
+    "id": 20,
+    "name": "Sports Cap",
+    "price": 1232,
+    "description": "Comfortable cap great for outdoor activities.",
+    "image": "/images/sports-cap.jpg",
+    "rating": 4.1,
+    "category": "Accessories"
+  },
+  {
+    "id": 21,
+    "name": "Earphones",
+    "price": 2992,
+    "description": "Noise-isolating wired earphones with microphone.",
+    "image": "/images/earphones.jpg",
+    "rating": 4.0,
+    "category": "Electronics"
+  },
+  {
+    "id": 22,
+    "name": "Bluetooth Speaker",
+    "price": 7833,
+    "description": "Portable Bluetooth speaker with clear sound.",
+    "image": "/images/bluetooth-speaker.jpg",
+    "rating": 4.3,
+    "category": "Electronics"
+  },
+  {
+    "id": 23,
+    "name": "Wireless Mouse",
+    "price": 2200,
+    "description": "Ergonomic wireless mouse with long battery life.",
+    "image": "/images/wireless-mouse.jpg",
+    "rating": 4.2,
+    "category": "Electronics"
+  }
+
+]
